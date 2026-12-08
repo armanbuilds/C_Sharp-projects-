@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Oo]utput/
+
+# Visual Studio and IDE state
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages and generated restore files
+packages/
+*.nupkg
+project.lock.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
